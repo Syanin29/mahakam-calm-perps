@@ -55,7 +55,7 @@ def place(symbol, side, notional):
     global SEQ
     body = {"client_order_id": f"mf1.{COMMIT8}.{SEQ}", "symbol": symbol,
             "asset_class": "crypto", "side": side, "type": "market",
-            "time_in_force": "ioc", "notional": str(round(notional, 2))}
+            "time_in_force": "day", "notional": str(round(notional, 2))}
     SEQ += 1
     try:
         d = call("POST", "/v1/orders", body); o = d.get("order", d)
@@ -72,7 +72,7 @@ def flatten():
         global SEQ
         body = {"client_order_id": f"mf1.{COMMIT8}.{SEQ}", "symbol": p["symbol"],
                 "asset_class": "crypto", "side": side, "type": "market",
-                "time_in_force": "ioc", "qty": str(abs(qty))}
+                "time_in_force": "day", "qty": str(abs(qty))}
         SEQ += 1
         try:
             call("POST", "/v1/orders", body); print("flatten", p["symbol"], qty, flush=True)
