@@ -10,7 +10,7 @@ API = os.environ.get("PREDICTED_API_URL", "https://api.predicted.gg")
 KEY = os.environ["CT_API_KEY"]
 COMMIT8 = os.environ.get("RACE_COMMIT8", "dev00000")
 SEQ = int(os.environ.get("SEQ_START", "1"))
-UNIVERSE = ["BTC", "ETH", "SOL", "XRP", "DOGE", "HYPE", "AVAX", "LINK", "SUI", "NEAR"]
+UNIVERSE = ["BTC", "ETH", "SOL", "XRP", "HYPE", "NEAR", "ZEC"]
 GROSS = 0.60
 CLOSE_TS = 1798933680  # 2027-01-02T23:48Z approx guard, flatten 2h before
 
