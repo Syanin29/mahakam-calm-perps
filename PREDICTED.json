@@ -1,0 +1,38 @@
+{
+ "handle": "mahakam-calm-perps",
+ "order": {
+  "accepted_at": "2026-12-27T02:18:25.466696Z",
+  "agent_id": "agt_2zizsv7zuhpqno6lfz73fbzir4",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:ooehiepihas5wiuhqvhxdbungmbmnw3ddpj5pjjn",
+  "event_seq": 1561376,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_osodh43s4pl4cguzyayljyaage",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-PERP.HYPERLIQUID",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T02:18:25.466696Z"
+ },
+ "receipt": {
+  "agent_id": "agt_2zizsv7zuhpqno6lfz73fbzir4",
+  "body_hash": "251a7b651a0cc5592d44b25d7e2d3ac6c9a95119d855c0d8328a919549f600f7",
+  "client_order_id": "mf1:ooehiepihas5wiuhqvhxdbungmbmnw3ddpj5pjjn",
+  "commitment": "e71c174fd68e954e8196557511115b02c126616fedd7aac80f4c63008e434dc3",
+  "event_seq": 1561376,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_osodh43s4pl4cguzyayljyaage",
+  "seq": 1,
+  "server_time": "2026-12-27T02:18:25.466696Z",
+  "signature": "LgZVm4yu9F+l25DrPl/7zhwrfxT6kf40na/MskAQQuOm4KL+0c97TluWUVeiQEmPCICKyop/1ApSM6JInIi3Dw==",
+  "version": 1
+ }
+}
